@@ -1,0 +1,15 @@
+# Nmap 7.99 scan initiated Mon Jul 20 15:08:40 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sn -oA Network_discovery 192.168.100.0/24
+Host: 192.168.100.1 ()	Status: Up
+Host: 192.168.100.8 ()	Status: Up
+Host: 192.168.100.21 ()	Status: Up
+Host: 192.168.100.22 ()	Status: Up
+Host: 192.168.100.34 ()	Status: Up
+Host: 192.168.100.40 ()	Status: Up
+Host: 192.168.100.45 ()	Status: Up
+Host: 192.168.100.49 ()	Status: Up
+Host: 192.168.100.137 ()	Status: Up
+Host: 192.168.100.162 ()	Status: Up
+Host: 192.168.100.169 ()	Status: Up
+Host: 192.168.100.193 ()	Status: Up
+Host: 192.168.100.76 ()	Status: Up
+# Nmap done at Mon Jul 20 15:08:46 2026 -- 256 IP addresses (13 hosts up) scanned in 6.07 seconds
